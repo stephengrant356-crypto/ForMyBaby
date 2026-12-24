@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173a30">
+    <meta name="description" content="A little Christmas, just for you, made from our favorite moments.">
+    <title>Our Memories | A Little Christmas, Just for You</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=20261225">
+    <script src="assets/js/script.js?v=20261225" defer></script>
+</head>
+<body class="page-memories">
+<canvas class="snowfall" id="snowfall" aria-hidden="true"></canvas>
+<svg class="page-transition" id="page-transition" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" hidden>
+    <rect class="page-transition-curtain" id="page-transition-curtain" x="-100" y="0" width="100" height="100" fill="#173a30">
+        <animate id="page-transition-wipe" attributeName="x" from="-100" to="0" dur=".68s" fill="freeze" begin="indefinite"></animate>
+    </rect>
+    <path class="page-transition-star" d="M50 34 54 46 66 50 54 54 50 66 46 54 34 50 46 46Z" fill="#e0c993" opacity="0">
+        <animate id="page-transition-star-fade" attributeName="opacity" from="0" to="1" dur=".5s" fill="freeze" begin="indefinite"></animate>
+        <animateTransform id="page-transition-star-spin" attributeName="transform" type="rotate" from="0 50 50" to="180 50 50" dur=".68s" fill="freeze" begin="indefinite" additive="sum"></animateTransform>
+    </path>
+</svg>
+<header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="A Little Christmas, Just for You, home" data-page-transition data-transition-direction="previous">A Little Christmas, <span>Just for You</span></a>
+</header>
+
+<main class="memories-page">
+    <section class="memories section-wrap" aria-labelledby="memories-title">
+        <div class="section-heading">
+            <p class="eyebrow">Little moments, kept close</p>
+            <h1 id="memories-title">Our <em>Memories</em></h1>
+            <p class="section-intro">A little world of us, made from all the moments I never want to forget.</p>
+            <span class="heading-flourish" aria-hidden="true">✳</span>
+        </div>
+
+        <div class="scrapbook-note">
+            <span class="scrapbook-note-flourish" aria-hidden="true">❧</span>
+            <p>Every picture is a little way of saying <em>I'm glad it's you.</em></p>
+            <span class="scrapbook-note-count">15 kept moments <span aria-hidden="true">✳</span></span>
+        </div>
+
+        <div class="photo-gallery" aria-label="Our scrapbook">
+            <button class="photo-card" type="button" style="--photo-delay: 0ms" data-photo-src="images/1ba4df00-03ca-464a-8d28-047722ba30cd.jpg" data-photo-caption="Our kind of magic" aria-label="Open photo: Our kind of magic">
+                <span class="photo-print"><img src="images/1ba4df00-03ca-464a-8d28-047722ba30cd.jpg" alt="Our kind of magic" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">01</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 28ms" data-photo-src="images/3ab07bf3-220a-4262-9466-d5a10c50dbf8.jpg" data-photo-caption="A little more us" aria-label="Open photo: A little more us">
+                <span class="photo-print"><img src="images/3ab07bf3-220a-4262-9466-d5a10c50dbf8.jpg" alt="A little more us" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">02</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 56ms" data-photo-src="images/4a8d3445-20aa-401b-b9c6-fa302ef32f59.jpg" data-photo-caption="My favorite place" aria-label="Open photo: My favorite place">
+                <span class="photo-print"><img src="images/4a8d3445-20aa-401b-b9c6-fa302ef32f59.jpg" alt="My favorite place" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">03</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 84ms" data-photo-src="images/9e31e336-3542-4ae4-be57-665a9a2b31d7.jpg" data-photo-caption="The days I keep" aria-label="Open photo: The days I keep">
+                <span class="photo-print"><img src="images/9e31e336-3542-4ae4-be57-665a9a2b31d7.jpg" alt="The days I keep" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">04</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 112ms" data-photo-src="images/81fcc00c-e240-4f25-8513-5cbb0b3dc25a.jpg" data-photo-caption="Love, caught in a moment" aria-label="Open photo: Love, caught in a moment">
+                <span class="photo-print"><img src="images/81fcc00c-e240-4f25-8513-5cbb0b3dc25a.jpg" alt="Love, caught in a moment" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">05</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 140ms" data-photo-src="images/931be229-7629-4a7d-9903-53931e14327b.jpg" data-photo-caption="Our kind of magic" aria-label="Open photo: Our kind of magic">
+                <span class="photo-print"><img src="images/931be229-7629-4a7d-9903-53931e14327b.jpg" alt="Our kind of magic" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">06</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 168ms" data-photo-src="images/6441ce17-33c2-4eea-91d4-b25922384732.jpg" data-photo-caption="A little more us" aria-label="Open photo: A little more us">
+                <span class="photo-print"><img src="images/6441ce17-33c2-4eea-91d4-b25922384732.jpg" alt="A little more us" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">07</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 196ms" data-photo-src="images/abb96684-602b-4fac-92d3-277bb09454af.jpg" data-photo-caption="My favorite place" aria-label="Open photo: My favorite place">
+                <span class="photo-print"><img src="images/abb96684-602b-4fac-92d3-277bb09454af.jpg" alt="My favorite place" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">08</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 224ms" data-photo-src="images/bc32f432-2695-424e-a070-eb91b9cacfc5.jpg" data-photo-caption="The days I keep" aria-label="Open photo: The days I keep">
+                <span class="photo-print"><img src="images/bc32f432-2695-424e-a070-eb91b9cacfc5.jpg" alt="The days I keep" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">09</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 252ms" data-photo-src="images/c2c535d0-f135-4874-89b1-d8427bdc03e2.jpg" data-photo-caption="Love, caught in a moment" aria-label="Open photo: Love, caught in a moment">
+                <span class="photo-print"><img src="images/c2c535d0-f135-4874-89b1-d8427bdc03e2.jpg" alt="Love, caught in a moment" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">10</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 280ms" data-photo-src="images/d44c4187-7474-48d1-9131-e16ea3fc577c.jpg" data-photo-caption="Our kind of magic" aria-label="Open photo: Our kind of magic">
+                <span class="photo-print"><img src="images/d44c4187-7474-48d1-9131-e16ea3fc577c.jpg" alt="Our kind of magic" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">11</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 308ms" data-photo-src="images/e7e7ff9d-46c9-46ae-9edc-aeea16e37418.jpg" data-photo-caption="A little more us" aria-label="Open photo: A little more us">
+                <span class="photo-print"><img src="images/e7e7ff9d-46c9-46ae-9edc-aeea16e37418.jpg" alt="A little more us" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">12</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 336ms" data-photo-src="images/e591ff53-605a-4949-ac26-d8afa45cce06.jpg" data-photo-caption="My favorite place" aria-label="Open photo: My favorite place">
+                <span class="photo-print"><img src="images/e591ff53-605a-4949-ac26-d8afa45cce06.jpg" alt="My favorite place" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">13</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 364ms" data-photo-src="images/f0bada1a-3356-4f03-8aa6-7bb69a586a6d.jpg" data-photo-caption="The days I keep" aria-label="Open photo: The days I keep">
+                <span class="photo-print"><img src="images/f0bada1a-3356-4f03-8aa6-7bb69a586a6d.jpg" alt="The days I keep" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">14</span>
+            </button>
+            <button class="photo-card" type="button" style="--photo-delay: 392ms" data-photo-src="images/fafb757c-94d8-4386-b78e-4d51f9ace7b4.jpg" data-photo-caption="Love, caught in a moment" aria-label="Open photo: Love, caught in a moment">
+                <span class="photo-print"><img src="images/fafb757c-94d8-4386-b78e-4d51f9ace7b4.jpg" alt="Love, caught in a moment" loading="lazy"><span class="photo-peek" aria-hidden="true">A closer look <span>♡</span></span></span>
+                <span class="photo-number" aria-hidden="true">15</span>
+            </button>
+        </div>
+    </section>
+
+    <nav class="story-pagination" aria-label="Return to homepage">
+        <div class="story-pagination-links">
+            <a class="story-page-link story-page-home" href="index.html" data-page-transition data-transition-direction="previous">
+                <span class="story-page-arrow" aria-hidden="true">&larr;</span>
+                <span class="story-page-label"><small>Return to</small><strong>Home</strong></span>
+            </a>
+        </div>
+    </nav>
+</main>
+
+<footer class="site-footer">
+    <span class="footer-sprig" aria-hidden="true">✳</span>
+    <p>Made with love, just for you.</p>
+</footer>
+
+<dialog class="photo-viewer" id="photo-viewer" aria-label="Photo viewer">
+    <div class="viewer-frame">
+        <div class="viewer-heart-rain" aria-hidden="true"></div>
+        <button class="viewer-close" type="button" aria-label="Close photo viewer">&times;</button>
+        <button class="viewer-arrow viewer-previous" type="button" aria-label="Previous photo">&lsaquo;</button>
+        <figure><img class="viewer-image" src="" alt=""></figure>
+        <button class="viewer-arrow viewer-next" type="button" aria-label="Next photo">&rsaquo;</button>
+    </div>
+</dialog>
+</body>
+</html>

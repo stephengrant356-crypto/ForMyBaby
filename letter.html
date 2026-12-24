@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#173a30">
+    <meta name="description" content="A little Christmas, just for you, made from our favorite moments.">
+    <title>A Letter for You | A Little Christmas, Just for You</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=20261225">
+    <script src="assets/js/script.js?v=20261225" defer></script>
+</head>
+<body class="page-letter">
+<canvas class="snowfall" id="snowfall" aria-hidden="true"></canvas>
+<svg class="page-transition" id="page-transition" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" hidden>
+    <rect class="page-transition-curtain" id="page-transition-curtain" x="-100" y="0" width="100" height="100" fill="#173a30">
+        <animate id="page-transition-wipe" attributeName="x" from="-100" to="0" dur=".68s" fill="freeze" begin="indefinite"></animate>
+    </rect>
+    <path class="page-transition-star" d="M50 34 54 46 66 50 54 54 50 66 46 54 34 50 46 46Z" fill="#e0c993" opacity="0">
+        <animate id="page-transition-star-fade" attributeName="opacity" from="0" to="1" dur=".5s" fill="freeze" begin="indefinite"></animate>
+        <animateTransform id="page-transition-star-spin" attributeName="transform" type="rotate" from="0 50 50" to="180 50 50" dur=".68s" fill="freeze" begin="indefinite" additive="sum"></animateTransform>
+    </path>
+</svg>
+<header class="site-header">
+    <a class="wordmark" href="index.html" aria-label="A Little Christmas, Just for You, home" data-page-transition data-transition-direction="previous">A Little Christmas, <span>Just for You</span></a>
+</header>
+
+<main class="letter-section" aria-labelledby="letter-title">
+    <div class="letter-inner">
+        <div class="section-heading">
+            <p class="eyebrow">A few words from my heart</p>
+            <h1 id="letter-title">A Letter <em>for You</em></h1>
+            <p class="section-intro">Something to open when the Christmas lights are glowing.</p>
+        </div>
+        <div class="letter-experience">
+            <div class="envelope-scene">
+                <div class="envelope" id="envelope" aria-hidden="true">
+                    <div class="envelope-back"></div>
+                    <div class="letter-paper" id="letter-paper"><span class="paper-star" aria-hidden="true">✳</span></div>
+                    <div class="envelope-front"></div>
+                    <div class="envelope-flap"></div>
+                    <span class="envelope-seal" aria-hidden="true">✳</span>
+                </div>
+                <button class="button button-gold letter-button" id="open-letter" type="button" aria-expanded="false" aria-controls="letter-reveal">
+                    Open my letter <span aria-hidden="true">♡</span>
+                </button>
+            </div>
+            <article class="letter-reveal" id="letter-reveal" aria-live="polite" hidden>
+                <p class="letter-date">Christmas, with love</p>
+                <p class="letter-copy" id="letter-copy"></p>
+                <span class="letter-endmark" aria-hidden="true">✳</span>
+            </article>
+            <script type="text/plain" id="letter-source">To my dearest Kyla, My bestfriend, My baby, My love, My pretty baby, and My Soulmate,
+
+This Christmas, I keep thinking about how lucky I am to have you beside me. The little things we share have become my favorite parts of every day. Baby,  I still cant believe that I have you baby, I cherished every moments in our lives beb, alaso know that I am always right here by your side langga ko, Ill make sure to keep you safe always and to protect you at all cost. Beb, no words can express how thank ful I am to you, Thank you for every laugh, every kind word, and every ordinary moment that feels a little more magical because it is ours. Grabe nga thankful ko to the point I cried that one night kay lord kay gi gaan yako the most precious gift I have ever received in my life baby. Stephen/babyboo will always be here for you okay? if may probs ka, just feel free to open up im willing to listen babyy, YOU ARE ALWAYS SAFE WITH ME. And for that, I LOVE YOU SO MUCH MY KYLAAAA. Merry Christmas babyyy and may God bless you always. MWAMWAMWAMWA
+
+You are my favorite gift, today and always.
+
+All my love XOXO,
+Your babyboo, Stephen <3</script>
+        </div>
+        <nav class="story-pagination" aria-label="Return to homepage">
+            <div class="story-pagination-links">
+                <a class="story-page-link story-page-home" href="index.html" data-page-transition data-transition-direction="previous">
+                    <span class="story-page-arrow" aria-hidden="true">&larr;</span>
+                    <span class="story-page-label"><small>Return to</small><strong>Home</strong></span>
+                </a>
+            </div>
+        </nav>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <span class="footer-sprig" aria-hidden="true">✳</span>
+    <p>Made with love, just for you.</p>
+</footer>
+</body>
+</html>
